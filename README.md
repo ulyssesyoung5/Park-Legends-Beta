@@ -1,4 +1,4 @@
-# Park Legends — 5.3.0 Beta
+# Park Legends — 5.6.37 Release Candidate
 Build your player. Own the court. Become a legend.
 
 A 3D single-player half-court basketball game with custom builds, career progression, five bosses, attributes, badges, takeovers, outfits and practice. Progress is stored locally in your browser.

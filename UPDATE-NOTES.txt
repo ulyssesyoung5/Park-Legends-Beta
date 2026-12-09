@@ -1,0 +1,12 @@
+5.6.4 partial update. See chat for verification and outstanding work. Original assets retained. Developer tools experimental; do not publish developer edition.
+5.6.25: locked Kings invitation, sequential stages, persistent invitation and developer bypass.
+
+5.6.26: Main menu subtitle alignment, cream titles, themed subtitles and focus glow.
+
+5.6.29: Native four-card Kings layout, detailed silhouettes, preserved emblems and progression.
+
+5.6.31: Locked Kings black background, larger portraits and emblems, compact progress and silver footer. Gameplay unchanged.
+
+5.6.32: Crimson locked Kings presentation, compact header spacing; gameplay unchanged.
+
+5.6.33: Crimson outlined black headings, slow pulse and subtle displacement, themed hidden-name and takeover label pulses; reduced motion support. Existing progression and assets preserved.
